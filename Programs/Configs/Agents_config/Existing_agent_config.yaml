@@ -1,0 +1,3 @@
+Use_existing_agent : True
+existing_agent_file_path: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Pre_trained_module\best_val_loss_agent.ckpt
+

@@ -1,0 +1,75 @@
+jobs:
+  Job0:
+    deadline: 11
+    process-1:
+      duration: 8
+      machine: machine1
+      order: 1
+    process-2:
+      duration: 2
+      machine: machine0
+      order: 2
+  Job1:
+    deadline: 41
+    process-1:
+      duration: 7
+      machine: machine0
+      order: 1
+    process-2:
+      duration: 5
+      machine: machine3
+      order: 2
+    process-3:
+      duration: 8
+      machine: machine0
+      order: 3
+    process-4:
+      duration: 8
+      machine: machine0
+      order: 4
+    process-5:
+      duration: 7
+      machine: machine0
+      order: 5
+  Job2:
+    deadline: 36
+    process-1:
+      duration: 8
+      machine: machine1
+      order: 1
+    process-2:
+      duration: 3
+      machine: machine0
+      order: 2
+    process-3:
+      duration: 7
+      machine: machine2
+      order: 3
+    process-4:
+      duration: 2
+      machine: machine3
+      order: 4
+    process-5:
+      duration: 7
+      machine: machine3
+      order: 5
+  Job3:
+    deadline: 16
+    process-1:
+      duration: 3
+      machine: machine2
+      order: 1
+    process-2:
+      duration: 5
+      machine: machine2
+      order: 2
+    process-3:
+      duration: 5
+      machine: machine1
+      order: 3
+machines:
+  machine0: 1
+  machine1: 1
+  machine2: 1
+  machine3: 2
+name: data_31

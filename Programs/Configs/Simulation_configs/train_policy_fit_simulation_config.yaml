@@ -1,0 +1,11 @@
+agent:
+  agent_config_file_path: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Configs\Agents_config\BiGCN_agent_config.yaml
+
+data:
+  train_database_directory: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Database\Train_database
+  validation_database_directory: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Database\Validation_database
+  test_database_directory: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Database\Test_database
+  batch_size: 20
+  shuffle: True
+
+step_limit: 100

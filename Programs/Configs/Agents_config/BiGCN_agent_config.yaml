@@ -1,0 +1,15 @@
+BiGCN:
+  out_initial_place_feature_number: 50
+  out_initial_transition_feature_number: 50
+  message_passing_place_feature_number: 50
+  message_passing_transition_feature_number: 50
+  activation: SiLU
+  depth: 6
+  use_bias: False
+
+waiting_time_soft_decision:
+  activation: ReLU
+  use_bias: True
+
+firing_soft_decision:
+  use_bias: False

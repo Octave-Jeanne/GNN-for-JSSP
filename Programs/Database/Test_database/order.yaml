@@ -1,0 +1,223 @@
+###########################################################
+# File organization
+###########################################################
+
+#Problem name
+# name
+
+#machines:
+# machine name: machine number
+
+#jobs:
+# job name: 
+#  deadline: deadline number in hours
+#  process name: 
+#    order: index of the process order
+#    machine: name of the machine that is required to do the process
+#    duration: process duration in hours
+
+name: "Main_order_problem"
+
+machines:
+
+  T: 1
+  R: 1
+  FT: 2
+  F: 2
+
+
+jobs:
+
+  A:
+    deadline: 8
+
+    process-1:
+      order: 1
+      machine: FT
+      duration: 1
+    process-2:
+      order: 2
+      machine: F
+      duration: 2
+
+  B:
+    deadline: 8
+    process-1:
+      order: 1
+      machine: T
+      duration: 2
+
+    process-2:
+      order: 2
+      machine: F
+      duration: 2
+
+    process-3:
+      order: 3
+      machine: FT
+      duration: 1
+
+  C:
+    deadline: 16
+    process-1:
+      order: 1
+      machine: FT
+      duration: 3
+
+    process-2:
+      order: 2
+      machine: T
+      duration: 1
+
+    process-3:
+      order: 3
+      machine: R
+      duration: 1
+    
+    process-4:
+      order: 4
+      machine: F
+      duration: 3
+
+  D:
+    deadline: 24
+    process-1:
+      order: 1
+      machine: T
+      duration: 4
+
+    process-2:
+      order: 2
+      machine: FT
+      duration: 10
+
+    process-3:
+      order: 3
+      machine: R
+      duration: 3
+    
+    process-4:
+      order: 4
+      machine: FT
+      duration: 6
+
+    process-5:
+      order: 5
+      machine: F
+      duration: 8
+
+  E:
+    deadline: 40
+    process-1:
+      order: 1
+      machine: R
+      duration: 3
+
+    process-2:
+      order: 2
+      machine: FT
+      duration: 6
+
+    process-3:
+      order: 3
+      machine: T
+      duration: 5
+    
+    process-4:
+      order: 4
+      machine: R
+      duration: 2
+
+    process-5:
+      order: 5
+      machine: F
+      duration: 8
+
+  F:
+    deadline: 24
+
+    process-1:
+      order: 1
+      machine: T
+      duration: 6
+
+    process-2:
+      order: 2
+      machine: FT
+      duration: 6
+
+    process-3:
+      order: 3
+      machine: F
+      duration: 6
+    
+  G:
+    deadline: 32
+    process-1:
+      order: 1
+      machine: FT
+      duration: 3
+
+    process-2:
+      order: 2
+      machine: R
+      duration: 5
+
+    process-3:
+      order: 3
+      machine: T
+      duration: 5
+    
+    process-4:
+      order: 4
+      machine: F
+      duration: 8
+
+  H:
+    deadline: 24
+    process-1:
+      order: 1
+      machine: FT
+      duration: 3
+
+    process-2:
+      order: 2
+      machine: R
+      duration: 5
+
+    process-3:
+      order: 3
+      machine: T
+      duration: 5
+    
+    process-4:
+      order: 4
+      machine: FT
+      duration: 6
+
+    process-5:
+      order: 5
+      machine: F
+      duration: 11
+
+  I:
+    deadline: 32
+    process-1:
+      order: 1
+      machine: T
+      duration: 6
+
+    process-2:
+      order: 2
+      machine: FT
+      duration: 5
+
+    process-3:
+      order: 3
+      machine: F
+      duration: 6
+    
+
+    
+
+    

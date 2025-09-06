@@ -1,0 +1,28 @@
+loss:
+  loss_type: Policy_fit
+  target_model_config_path: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Configs\Agents_config\Dummy_agent_config.yaml
+  firing_mse_waiting_mse_importance: 0.4
+
+optimization_config:
+  optimizers_config:
+    optimizer:
+      type: 'AdamW'
+      config:
+        lr: 1.0e-3
+        betas: [0.9, 0.999]
+        weight_decay: 0.01
+  
+  schedulers_config:
+    scheduler:
+      type: 'StepLR'
+      config:
+        step_size: 100
+        gamma: 0.1
+
+max_epochs: 100
+
+save:
+  save_best_validation_performance: True
+  save_best_train_performance: True
+  model_saves_folder_path: C:\Users\octav\Documents\Cours\ARIA\IA et ML pour graphes\Projet\Machine scheduling\Programs_v8\Saved_models\Policy_fit
+  specific_saves_folder_name: wandb_experiment_name

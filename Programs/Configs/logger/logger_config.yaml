@@ -1,0 +1,3 @@
+use_wandb: True
+wandb_key: "37a895a97ce542880ecd3e83f2ead8e027b78158"
+project_name: "IA_ML_graphes_v8"
